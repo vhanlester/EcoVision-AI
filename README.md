@@ -2,7 +2,7 @@
 
 EcoVision AI is a Python-based waste detection system that uses Artificial Intelligence and Computer Vision to identify different types of waste through a camera.
 
-The system uses a custom-trained YOLO model and OpenCV to detect objects and display detection results through a dashboard.
+It uses a custom-trained YOLO model and OpenCV to detect objects and display results through a dashboard.
 
 ## Features
 
@@ -20,7 +20,7 @@ The system uses a custom-trained YOLO model and OpenCV to detect objects and dis
 - OpenCV
 - NumPy
 
-## Project Requirements
+## Requirements
 
 - Windows computer
 - Python installed
@@ -30,59 +30,59 @@ The system uses a custom-trained YOLO model and OpenCV to detect objects and dis
 ## Installation
 
 1. Download or clone this repository.
-2. Open the project folder in PowerShell or Terminal.
-3. Install the required Python libraries:
+2. Install the required libraries:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-4. Make sure the trained model file `best.pt` is in the project folder.
+3. Download the trained model:
 
-## Running EcoVision AI
+[Download EcoVision AI best.pt](https://drive.google.com/file/d/1QVfUGacPCXThbS8w3n_mlLTWvMseSk1j/view?usp=drive_link)
 
-Run the following command:
+4. Place `best.pt` inside the main EcoVision AI project folder.
+
+## Running the Application
+
+Open PowerShell or Terminal inside the project folder and run:
 
 ```bash
 python detect_objects.py
 ```
 
-Make sure your camera is connected and the camera source is correctly configured in the Python file.
+Make sure your camera is connected and the camera source is correctly configured.
 
 ## Project Structure
 
 ```text
 EcoVision_AI/
-│
 ├── best.pt
 ├── detect_objects.py
 ├── main.py
 ├── requirements.txt
-├── data.yaml
 ├── eco_classes.txt
 ├── README.md
 └── .gitignore
 ```
 
-## Dataset and Model
+## Dataset and Model Attribution
 
-The project uses a custom-trained YOLO model based on the YOLO Waste Detection dataset from Roboflow Universe.
+The project uses the YOLO Waste Detection dataset from Roboflow Universe.
 
-The original dataset is available here:
-
+Dataset source:
 https://universe.roboflow.com/projectverba/yolo-waste-detection
 
-Dataset attribution and licensing information should be retained when redistributing the dataset or derived materials.
+Please refer to the original dataset license and attribution information when redistributing this project or its trained model.
 
 ## Limitations
 
 - Detection accuracy may vary depending on lighting, object appearance, camera quality, and background.
 - Some waste types may be incorrectly classified.
-- The system's predictions should be manually checked, especially for hazardous waste.
+- Predictions involving hazardous waste should always be manually checked.
 
 ## Project Purpose
 
-EcoVision AI aims to demonstrate how Artificial Intelligence and Computer Vision can support waste identification and encourage proper waste segregation.
+EcoVision AI demonstrates how Artificial Intelligence and Computer Vision can support waste identification and encourage proper waste segregation.
 
 ---
 
